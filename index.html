@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookVerse | Digital Library</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">📚 BookVerse</h2>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#books">Books</a></li>
+
+                <li><a href="#about">About</a></li>
+
+            </ul>
+
+            <button id="themeBtn">🌙</button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+
+        <h1>Discover Books That Change Lives</h1>
+
+        <p>
+
+            Explore timeless books filled with wisdom,
+
+            inspiration and unforgettable life lessons.
+
+        </p>
+
+        <button id="recommendBtn">
+
+            📖 Recommend Me A Book
+
+        </button>
+
+    </section>
+
+
+    <!-- Search -->
+
+    <section class="search-section">
+
+        <input type="text" id="search" placeholder="Search a book...">
+
+    </section>
+
+
+    <!-- Categories -->
+
+    <section class="categories">
+
+        <button class="filter active" data-category="All">
+            📚 All
+        </button>
+
+        <button class="filter" data-category="Funny Books">
+            😂 Funny Books
+        </button>
+
+        <button class="filter" data-category="Detective">
+            🕵️ Detective
+        </button>
+
+        <button class="filter" data-category="Heartwarming">
+            ❤️ Heartwarming
+        </button>
+
+        <button class="filter" data-category="Self Improvement">
+            💪 Self Improvement
+        </button>
+
+        <button class="filter" data-category="Psychology">
+            🧠 Psychology
+        </button>
+
+        <button class="filter" data-category="Business">
+            💼 Business
+        </button>
+
+        <button class="filter" data-category="Science">
+            🔬 Science
+        </button>
+
+    </section>
+
+    <!-- Books -->
+
+    <section id="books">
+
+        <h2 class="section-title">
+
+            Featured Books
+
+        </h2>
+
+        <div id="bookContainer">
+
+            <!-- JavaScript will create book cards here -->
+
+        </div>
+
+    </section>
+
+
+    <!-- Book Modal -->
+
+    <div class="modal" id="bookModal">
+
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <img id="modalImage">
+
+            <h2 id="modalTitle"></h2>
+
+            <h4 id="modalAuthor"></h4>
+
+            <p id="modalCategory"></p>
+
+            <p id="modalDescription"></p>
+
+            <div id="modalLesson"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- About -->
+
+    <section id="about" class="about">
+
+        <h2>Why BookVerse?</h2>
+
+        <p>
+
+            BookVerse is a small digital library created using
+
+            HTML, CSS and JavaScript. It showcases inspiring
+
+            books that encourage personal growth, wisdom and
+
+            lifelong learning through a clean and interactive
+
+            interface.
+
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 BookVerse | Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
